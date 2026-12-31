@@ -1,7 +1,7 @@
 # NAME: Emby
-# DOMAIN-SUFFIX: 11
+# DOMAIN-SUFFIX: 12
 # DOMAIN-KEYWORD: 1
-# TOTAL: 12
+# TOTAL: 13
 DOMAIN-SUFFIX,hxd.as174.de
 DOMAIN-SUFFIX,free.lilyemby.com
 DOMAIN-SUFFIX,stream.synn.cc
@@ -13,4 +13,5 @@ DOMAIN-SUFFIX,v2.embyplus.org
 DOMAIN-SUFFIX,white.embymv.cc
 DOMAIN-SUFFIX,yuchu.tv
 DOMAIN-SUFFIX,liminalpro.liminalnet.us
+DOMAIN-SUFFIX,tv.ash.yt
 DOMAIN-KEYWORD,hxdemby.com
